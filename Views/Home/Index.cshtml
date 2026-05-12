@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+@* <div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div> *@
+
+<div id="react-canvas-root"></div>
+
+@section Scripts {
+    <!-- 2. The Script Tag -->
+    <!-- Pro Tip: Use asp-append-version="true" -->
+    <!-- This forces the browser to download a new version of the JS -->
+    <!-- whenever you compile a new build, preventing nasty caching bugs. -->
+    <script type="module" src="~/js/react/builder-bundle.js" asp-append-version="true"></script>
+}
